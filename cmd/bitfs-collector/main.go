@@ -66,6 +66,7 @@ func run() error {
 		}
 	}
 	mux := http.NewServeMux()
+	mux.HandleFunc(collector.HealthPath, archive.HandleHealth)
 	mux.HandleFunc(collector.SubmissionsPath, withSem(store.Handle))
 	mux.HandleFunc(collector.ArchivesPath, withSem(v2.HandleList))
 	mux.HandleFunc(collector.ArchivesPath+"/", withSem(v2.HandleArtifact))
