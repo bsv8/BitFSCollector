@@ -21,7 +21,3 @@ require (
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.12.1 // indirect
 )
-
-// 开发期指向相邻源码；首发版本必须锁定已发布的精确版本并删除本行。
-// Development only: first release must pin the published version instead.
-replace github.com/bsv8/BitFSCollectorProtocol => ../BitFSCollectorProtocol
